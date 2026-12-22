@@ -1,0 +1,12 @@
+# Example trial definition for free-contest-trial-boundary.
+# Example values only. Never commit real identifiers, wallet addresses,
+# account names, or credentials; the real trial.json stays local.
+trial:
+  start_date: "2026-01-01"    # first day entries may be placed
+  review_date: "2026-01-08"   # summary day: keep or drop, from the numbers
+boundaries:
+  max_entry_fee: 0            # free fields only, no exceptions
+  allow_social_post: false    # entries requiring a post are blocked
+  allow_recruiting: false     # entries requiring recruiting are blocked
+reporting:
+  report_only_if_profit: true # silent until review unless money is made
